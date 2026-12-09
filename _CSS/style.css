@@ -29,6 +29,23 @@ body {
     align-items: center;
     gap: 35px;
     margin-right: 40px;
+
+}
+
+.btn {
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
 }
 
 .menu a {
@@ -49,7 +66,7 @@ body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-.sobre h1 {
+.sobre h2 {
     color: darkblue;
 }
 
@@ -61,7 +78,6 @@ body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-.nossosServicos h1,
 h2 {
     color: darkblue;
 }
@@ -81,8 +97,12 @@ h2 {
     border-radius: 5px;
     width: 1000px;
     margin-right: 10px;
+    cursor: pointer;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
 }
-
+img:hover{
+transform: translateY(-1px) scale(1.01);
+}
 .texto {
     width: 900px;
     height: 563px;
@@ -93,6 +113,39 @@ h2 {
     background-color: rgba(56, 189, 248, 0.2);
 
 }
-.texto h1{
+
+.texto h2 {
     color: darkblue;
+}
+
+.texto p {
+    font-size: 18px;
+}
+
+.title1 {
+    border: 2px solid darkblue;
+    border-radius: 5px;
+    background-color: #74BFF9;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: darkblue;
+}
+
+.title2 {
+    border: 2px solid darkblue;
+    border-radius: 5px;
+    background-color: #74BFF9;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: darkblue;
+}
+
+footer {
+    border: 2px solid darkblue;
+    border-radius: 5px;
+    text-align: center;
+    background-color: rgba(56, 189, 248, 0.2);
+}
+.menu li{
+    list-style: none;
 }

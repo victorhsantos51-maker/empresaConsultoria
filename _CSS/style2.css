@@ -5,7 +5,8 @@ body {
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
-h1{
+
+h1 {
     color: darkblue;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
@@ -26,6 +27,7 @@ h1{
     width: 250px;
     height: auto;
 }
+
 .menu {
     display: flex;
     align-items: center;
@@ -42,24 +44,46 @@ h1{
     border: 2px solid;
     border-radius: 5px;
 }
+
+.menu ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    margin: 0;
+    padding: 0;
+}
+
+.menu .btn {
+    display: inline-block;
+    text-decoration: none;
+}
+
 .btn {
-  background-color: #2563eb;
-  color: #ffffff;
-  padding: 12px 24px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .btn:hover {
-  background-color: #1d4ed8;
-  transform: translateY(-2px) scale(1.03);
-  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+    background-color: #1d4ed8;
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
 }
 
 .formularios {
-    margin-top: 20px;
+    margin-top: 15px;
     display: flex;
     flex-direction: row;
     justify-content: space-around;
@@ -71,7 +95,7 @@ h1{
 }
 
 .formulario {
-    margin-top: 20px;
+    margin-top: 2px;
     width: 70%;
     min-height: 700px;
     border: 2px solid darkblue;
@@ -89,7 +113,7 @@ h1{
     color: #0645a5;
 }
 
-.formulario button{
+.formulario button {
     text-decoration: none;
     color: white;
     font-size: 25px;
@@ -99,28 +123,30 @@ h1{
     border-radius: 5px;
 }
 
-.formulario select{
+.formulario select {
     width: 700px;
     height: 30px;
 }
 
-input{
+input {
     width: 700px;
     height: 20px;
 }
 
-textarea{
+textarea {
     width: 700px;
     height: auto;
     resize: none;
 }
-footer{
+
+footer {
     border: 2px solid darkblue;
     border-radius: 5px;
     text-align: center;
     background-color: rgba(56, 189, 248, 0.2);
     color: darkblue;
 }
-li{
+
+li {
     list-style: none;
 }
